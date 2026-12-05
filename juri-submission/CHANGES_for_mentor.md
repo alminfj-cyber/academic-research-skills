@@ -130,3 +130,20 @@ Files: `paper/revision1/` — highlighted manuscript (yellow = new, struck = rem
 The main text is still 15 pages (LibreOffice). The response letter quotes every comment verbatim.
 - 2026-11-26: Reviewer 1's suggested comparison table was replaced by a paragraph (Option A). The notation table is now Table 1, the coefficients table Table 2, and the error table Table 3. The response letter explains the choice.
 - 2026-11-26: the verification script is replaced by one Python file presented as the paper's code (Supplementary Code S1, Note S6). It follows the method of Note S3 and Eq. (20), computes every reported value and draws Figs. 1, 2, S1 and S2. The paper, the response letter and the study guide no longer call it a verification script. ⚠ The AI-use statement must still say that AI helped write this code.
+
+## 8. Changes made on top of the mentor's blue edits (2026-12-05)
+The mentor's file was used as the base. Every blue edit is kept word for word and now shows yellow, like the rest of the revision. Only the items below changed; please approve them.
+1. **Table 1 is now cited in the text.** The research-gap paragraph ends "…summarized in Table 1." JURI requires every table to be cited in order.
+2. **The earlier comparison paragraph is removed** ("The present work differs from these studies…"). Table 1 now carries this content.
+3. **Code supply.** The portal has a single manuscript slot. Data Availability and Note S6 now say the code is listed in Note S6 and the executable file is available from the corresponding author, instead of "supplied separately". If the .py file can be emailed to the editorial office, the mentor's wording can be restored.
+4. **Page limit.** To keep the main text at 15 pages:
+   - Figs. 1 and 2 are now 12 cm wide instead of 13.5 cm (still above 600 dpi);
+   - four sentences that repeat other text were removed:
+     - §2: "The stationary-value argument and these optical coefficients are therefore established inputs…" (now in Table 1);
+     - §4.1.2: "Only the exterior admissible root is used (Section 3.4)." (§3.4 covers it);
+     - §4.1.5: "Agreement of both coefficients provides an independent check on the expansion.";
+     - §4.2.2: "Independent high-precision solutions of the original horizon equations reproduce the polynomial result." (Notes S5 and S6 state it).
+5. **The mentor's code is now Supplementary_Code_S1.py.** It runs, all checks pass, and its output matches Note S6 exactly.
+6. **The response letter is updated** to match: Table 1 is the comparison table, the tables are renumbered, and the q²/r² values, the 3.8 × 10⁻¹⁵ figure, the rational bounds in Note S5.1 and the code are described.
+
+Checks: all equations are identical to the submitted paper, the four figures are present, no blue text remains, the files are anonymous, and the clean main text is 15 pages (LibreOffice).
