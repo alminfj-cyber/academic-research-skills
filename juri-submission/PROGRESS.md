@@ -126,3 +126,4 @@ _(each stage appends one line: date · stage · version · result summary)_
 - 2026-12-05 · REV1 · mentor's blue edits adopted as the base (1,021 runs → yellow); Table 1 (comparison) cited; comparison paragraph removed; code-supply wording fits the single upload slot; Figs. 1–2 at 12 cm and 4 redundant sentences removed to keep 15 pp; mentor's code verified (all checks pass, output identical); response letter updated
 - 2026-12-05 · REV1 · abstract trimmed from 254 to 247 words (two redundant phrases); main 15 pp
 - 2026-12-07 · REV1 · final files rebuilt from the mentor's file on a new machine with the same edits, plus removal of the repeated Note S3 grid sentence; letter checked phrase by phrase against the manuscript (all quotes, numbers and tables match); abstract 247 words; main 15 pp; code output identical to Note S6
+- 2026-12-07 · REV1 · Note S3 grid sentence kept as in the mentor's version; letter's comment-15 answer softened to match

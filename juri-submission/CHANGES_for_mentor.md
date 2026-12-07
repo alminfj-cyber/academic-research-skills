@@ -145,7 +145,7 @@ The mentor's file was used as the base. Every blue edit is kept word for word an
      - §4.2.2: "Independent high-precision solutions of the original horizon equations reproduce the polynomial result." (Notes S5 and S6 state it).
 5. **The mentor's code is now Supplementary_Code_S1.py.** It runs, all checks pass, and its output matches Note S6 exactly.
 6. **Abstract kept within 250 words.** The mentor's clarification brought it to 254 words, so two phrases were shortened: "…and each remains below one percent" ("at those points" removed; the sentence already says the points are sampled) and "reverses exactly once where both metrics have horizons" ("within the range" removed). It is now 247 words.
-7. **Note S3 repeat removed:** "The grid contains 1,001 equally spaced values of ϵ from 0 to 0.05." (already in §3.4), so the letter's statement that duplicated text was removed is fully accurate.
+7. **Note S3 grid sentence kept** as in the mentor's version; the letter now says "Duplicated text was removed" (not "throughout").
 8. **The response letter is updated** to match: Table 1 is the comparison table, the tables are renumbered, and the q²/r² values, the 3.8 × 10⁻¹⁵ figure, the rational bounds in Note S5.1 and the code are described.
 
 Checks: all equations are identical to the submitted paper, the four figures are present, no blue text remains, the files are anonymous, and the clean main text is 15 pages (LibreOffice).
